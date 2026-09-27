@@ -23,16 +23,16 @@
       {
         "effect": {},
         "requirements": {
-          "condition": "minecraft:damage_source_properties",
+          "type": "minecraft:damage_source_properties",
           "predicate": {
             "tags": [
               {
                 "expected": true,
-                "id": "wolfenchantments:thunder_fang_immunity"
+                "id": "#wolfenchantments:thunder_fang_immunity"
               },
               {
                 "expected": false,
-                "id": "minecraft:bypasses_invulnerability"
+                "id": "#minecraft:bypasses_invulnerability"
               }
             ]
           }
@@ -59,14 +59,14 @@
         },
         "enchanted": "attacker",
         "requirements": {
-          "condition": "minecraft:all_of",
+          "type": "minecraft:all_of",
           "terms": [
             {
-              "condition": "minecraft:weather_check",
+              "type": "minecraft:weather_check",
               "thundering": true
             },
             {
-              "condition": "minecraft:entity_properties",
+              "type": "minecraft:entity_properties",
               "entity": "this",
               "predicate": {
                 "location": {
@@ -75,13 +75,13 @@
               }
             },
             {
-              "condition": "minecraft:damage_source_properties",
+              "type": "minecraft:damage_source_properties",
               "predicate": {
                 "is_direct": true
               }
             },
             {
-              "condition": "minecraft:random_chance_with_enchanted_bonus",
+              "type": "minecraft:random_chance_with_enchanted_bonus",
               "enchantment": "wolfenchantments:thunder_fang",
               "unenchanted_chance": 0.0,
               "enchanted_chance": {

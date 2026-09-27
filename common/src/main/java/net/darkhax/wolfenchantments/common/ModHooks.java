@@ -36,7 +36,7 @@ public class ModHooks {
     }
 
     public static int getLootingBoost(Holder<Enchantment> enchantment, LootContext context) {
-        if (enchantment.is(ModTags.SCAVENGER_BOOST) && context.getOptionalParameter(LootContextParams.ATTACKING_ENTITY) instanceof LivingEntity killer) {
+        if (enchantment.is(ModTags.SCAVENGER_BOOST) && context.getOptional(LootContextParams.ATTACKING_ENTITY) instanceof LivingEntity killer) {
             return ModTags.getCombinedLevel(ModTags.BOOSTS_LOOTING, killer);
         }
         return 0;
