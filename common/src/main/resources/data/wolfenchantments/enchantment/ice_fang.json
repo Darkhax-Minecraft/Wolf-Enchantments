@@ -61,7 +61,7 @@
             "movement_scale": -0.2
           },
           "particle": {
-            "type": "minecraft:item_snowball"
+            "type": "minecraft:freezing"
           },
           "speed": 1.0,
           "vertical_position": {
@@ -90,7 +90,7 @@
             "movement_scale": -0.2
           },
           "particle": {
-            "type": "minecraft:item_snowball"
+            "type": "minecraft:freezing"
           },
           "speed": 1.0,
           "vertical_position": {
@@ -119,7 +119,7 @@
             "movement_scale": -0.2
           },
           "particle": {
-            "type": "minecraft:item_snowball"
+            "type": "minecraft:freezing"
           },
           "speed": 1.0,
           "vertical_position": {
@@ -148,7 +148,7 @@
             "movement_scale": -0.2
           },
           "particle": {
-            "type": "minecraft:item_snowball"
+            "type": "minecraft:freezing"
           },
           "speed": 1.0,
           "vertical_position": {
@@ -177,7 +177,7 @@
             "movement_scale": -0.2
           },
           "particle": {
-            "type": "minecraft:item_snowball"
+            "type": "minecraft:freezing"
           },
           "speed": 1.0,
           "vertical_position": {
